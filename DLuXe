@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>OROUD LUXE | Perfumes Árabes Originales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    header {
+      background: linear-gradient(90deg, #000, #1a1a1a);
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      color: gold;
+      margin: 0;
+      font-size: 28px;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 14px;
+    }
+    .container {
+      padding: 20px;
+    }
+    .product {
+      background: #1c1c1c;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h2 {
+      margin: 10px 0 5px;
+      color: gold;
+    }
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      background: gold;
+      color: #000;
+      padding: 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      padding: 20px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>OROUD LUXE</h1>
+  <p>Perfumes Árabes Originales · Envíos a todo Ecuador</p>
+</header>
+
+<div class="container">
+
+  <div class="product">
+    <img src="https://via.placeholder.com/400x400?text=Khamrah+Qahwa" alt="Khamrah Qahwa">
+    <h2>Khamrah Qahwa – Lattafa</h2>
+    <p class="price">$60 USD</p>
+    <a class="btn" href="https://wa.me/593XXXXXXXXX">Comprar por WhatsApp</a>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/400x400?text=Hawas" alt="Hawas">
+    <h2>Hawas For Him – Rasasi</h2>
+    <p class="price">$70 USD</p>
+    <a class="btn" href="https://wa.me/593XXXXXXXXX">Comprar por WhatsApp</a>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/400x400?text=Yara" alt="Yara">
+    <h2>Yara – Lattafa</h2>
+    <p class="price">$40 USD</p>
+    <a class="btn" href="https://wa.me/593XXXXXXXXX">Comprar por WhatsApp</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 OROUD LUXE · Pagos seguros · Productos originales
+</footer>
+
+</body>
+</html>
